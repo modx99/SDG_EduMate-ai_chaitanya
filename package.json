@@ -1,0 +1,11 @@
+{
+  "name": "edumate-ai",
+  "version": "1.0.0",
+  "description": "EduMate AI personalized learning assistant prototype for SDG 4 Quality Education.",
+  "main": "script.js",
+  "scripts": {
+    "start": "npx serve ."
+  },
+  "author": "Chaitanya Karanjekar",
+  "license": "MIT"
+}

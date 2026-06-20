@@ -1,0 +1,164 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>EduMate AI | Personalized Learning Assistant</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <header class="topbar">
+      <div class="brand">
+        <span class="logo">E</span>
+        <div>
+          <strong>EduMate AI</strong>
+          <small>SDG 4: Quality Education</small>
+        </div>
+      </div>
+      <nav>
+        <a href="#home">Home</a>
+        <a href="#dashboard">Dashboard</a>
+        <a href="#chat">AI Tutor</a>
+        <a href="#resources">Resources</a>
+        <a href="#profile">Profile</a>
+      </nav>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="hero-copy">
+          <p class="eyebrow">Artificial Intelligence Capstone Project</p>
+          <h1>Personalized learning support for every student.</h1>
+          <p>
+            EduMate AI is a virtual study assistant that explains topics in simple language,
+            recommends learning resources, tracks progress, and supports students anytime.
+          </p>
+          <div class="actions">
+            <a class="button primary" href="#chat">Try AI Tutor</a>
+            <a class="button secondary" href="#dashboard">View Dashboard</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="chat-card">
+            <span class="tag">Live Tutor Preview</span>
+            <p class="question">Explain photosynthesis in simple words.</p>
+            <p class="answer">
+              Photosynthesis is the process where plants use sunlight, water, and carbon
+              dioxide to make food and release oxygen.
+            </p>
+          </div>
+          <div class="stats-row">
+            <div><strong>86%</strong><span>Progress</span></div>
+            <div><strong>24/7</strong><span>Support</span></div>
+            <div><strong>SDG 4</strong><span>Goal</span></div>
+          </div>
+        </div>
+      </section>
+
+      <section class="section problem">
+        <div>
+          <p class="eyebrow">Problem Statement</p>
+          <h2>Students need support beyond one-size-fits-all teaching.</h2>
+        </div>
+        <p>
+          Many students struggle to understand complex topics because classroom teaching
+          often cannot match every learner's speed, background, and doubts. EduMate AI helps
+          reduce this gap by giving instant explanations, topic simplification, and targeted
+          resource recommendations.
+        </p>
+      </section>
+
+      <section id="dashboard" class="section">
+        <div class="section-head">
+          <p class="eyebrow">Learning Dashboard</p>
+          <h2>Student progress overview</h2>
+        </div>
+        <div class="grid metrics">
+          <article>
+            <span>Questions Asked</span>
+            <strong>128</strong>
+            <p>Academic doubts solved through AI tutor sessions.</p>
+          </article>
+          <article>
+            <span>Study Streak</span>
+            <strong>14 days</strong>
+            <p>Consistent learning activity tracked by the platform.</p>
+          </article>
+          <article>
+            <span>Weak Area</span>
+            <strong>Physics</strong>
+            <p>Recommended focus based on previous learning history.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="chat" class="section split">
+        <div>
+          <p class="eyebrow">AI Chat Tutor</p>
+          <h2>Ask a question and get a simple explanation.</h2>
+          <p>
+            This prototype simulates how EduMate AI can answer student questions using an AI
+            model such as Google Gemini or OpenAI GPT.
+          </p>
+        </div>
+        <div class="chatbox">
+          <div id="messages" class="messages">
+            <div class="msg bot">Hi Chaitanya, ask me any academic question.</div>
+          </div>
+          <form id="chatForm">
+            <input id="chatInput" type="text" placeholder="Ask about maths, science, history..." />
+            <button type="submit">Send</button>
+          </form>
+        </div>
+      </section>
+
+      <section id="resources" class="section">
+        <div class="section-head">
+          <p class="eyebrow">Recommendations</p>
+          <h2>Personalized study resources</h2>
+        </div>
+        <div class="grid cards">
+          <article>
+            <h3>Algebra Basics</h3>
+            <p>Practice equations, variables, and word problems with step-by-step notes.</p>
+          </article>
+          <article>
+            <h3>Physics Motion</h3>
+            <p>Learn speed, velocity, acceleration, and graphs through simple examples.</p>
+          </article>
+          <article>
+            <h3>English Grammar</h3>
+            <p>Revise tenses, sentence structure, and writing skills for exams.</p>
+          </article>
+        </div>
+      </section>
+
+      <section id="profile" class="section split profile">
+        <div>
+          <p class="eyebrow">User Profile</p>
+          <h2>Personal learning history</h2>
+          <p>
+            Secure authentication and user profiles help EduMate AI personalize learning
+            based on student interests, previous questions, and performance.
+          </p>
+        </div>
+        <div class="profile-card">
+          <div class="avatar">CK</div>
+          <h3>Chaitanya Karanjekar</h3>
+          <p>Student | EduMate AI User</p>
+          <ul>
+            <li>Favorite subject: Computer Science</li>
+            <li>Current focus: Physics and Algebra</li>
+            <li>Preferred language: English / Hindi</li>
+          </ul>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <p>EduMate AI - AI Capstone Project by Chaitanya Karanjekar</p>
+    </footer>
+
+    <script src="script.js"></script>
+  </body>
+</html>
